@@ -1,0 +1,4 @@
+CPU High on srv1
+Disk Full on srv2
+Memory Leak detected
+Network latency high

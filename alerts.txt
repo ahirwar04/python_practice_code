@@ -1,0 +1,2 @@
+Error CPU High
+Disk Full
